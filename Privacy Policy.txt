@@ -1,65 +1,140 @@
-Política de Privacidade e Termos de Uso – Tarkad
-Última atualização: 24 de abril de 2026
+Esta Política de Privacidade explica como o Tarkad Wealth trata informações pessoais e financeiras durante o uso do aplicativo. Os Termos de Uso apresentam as condições de acesso aos recursos, às assinaturas e às ferramentas de planejamento financeiro.
 
-Bem-vindo ao Tarkad. Este documento estabelece as regras que regem a utilização do aplicativo e descreve como coletamos, utilizamos, armazenamos e protegemos os seus dados. Ao acessar ou utilizar o Tarkad, você concorda expressamente com as práticas descritas nesta Política de Privacidade e nos Termos de Uso.
+O tratamento de dados depende dos recursos utilizados, da autenticação na conta e das permissões concedidas. O aplicativo utiliza armazenamento no dispositivo e serviços de terceiros, incluindo serviços em nuvem. Por isso, não é correto afirmar que todos os dados permanecem exclusivamente no celular.
+PARTE 1 — POLÍTICA DE PRIVACIDADE
+1. Informações tratadas pelo aplicativo
+O Tarkad Wealth trata informações fornecidas pelo usuário e informações técnicas relacionadas ao funcionamento do aplicativo.
 
-PARTE 1: POLÍTICA DE PRIVACIDADE
-1. Coleta e Armazenamento de Dados
-A arquitetura do Tarkad foi projetada para oferecer flexibilidade e segurança no gerenciamento das suas informações financeiras. Os dados são estruturados em duas modalidades:
+Conforme os recursos utilizados, essas informações podem incluir:
+- Dados de perfil e conta: nome, endereço de e-mail, profissão e informações necessárias à autenticação.
+- Registros financeiros: receitas, despesas, transações, saldos, cartões de crédito, limites, investimentos e outros registros inseridos no aplicativo.
+- Informações técnicas e de diagnóstico: identificadores do dispositivo, versão do aplicativo, informações sobre falhas e dados de funcionamento.
+- Informações relacionadas à publicidade: identificadores de publicidade e dados de uso tratados pelos serviços responsáveis pela exibição de anúncios.
+O fornecimento de informações em um campo do aplicativo deve ser compatível com a finalidade desse campo. Evite inserir senhas bancárias, códigos de autenticação ou outros dados sensíveis em descrições e anotações financeiras.
+2. Armazenamento no dispositivo e sincronização em nuvem
+O Tarkad Wealth utiliza armazenamento local para dados necessários ao funcionamento do aplicativo.
 
-Armazenamento Local: Dados temporários e de execução básica são armazenados localmente no seu dispositivo móvel para garantir a fluidez do aplicativo.
+Para usuários autenticados, informações de perfil e registros financeiros são sincronizados com serviços do Google Firebase. Essa sincronização envolve o envio e o armazenamento de dados fora do dispositivo.
 
-Armazenamento em Nuvem (Google Firebase): Para usuários autenticados, as informações de perfil (nome, e-mail, profissão) e os dados do escopo financeiro (transações, saldos, limites de cartões de crédito e investimentos) são sincronizados e criptografados nos servidores do Google Firebase. Este processo assegura a integridade dos dados e permite a restauração do seu histórico financeiro em múltiplos dispositivos.
+O armazenamento em nuvem é utilizado para manter informações vinculadas à conta e permitir sua recuperação nos recursos disponibilizados pelo aplicativo. A disponibilidade e a atualização dos dados dependem de fatores como conexão com a internet, conclusão da sincronização e funcionamento dos serviços utilizados.
 
-2. Integração com Serviços de Terceiros
-Para viabilizar a infraestrutura, sincronização e monetização do aplicativo, o Tarkad utiliza serviços providos por terceiros. Estes serviços podem coletar informações operacionais e identificadores do dispositivo:
+O uso de armazenamento local não significa que o aplicativo inteiro funcione sem conexão ou que nenhum dado seja transmitido. Autenticação, sincronização, publicidade e outros recursos conectados podem depender de acesso à internet.
+3. Finalidades do tratamento
+As informações são utilizadas, conforme o recurso acessado, para:
+- Criar e autenticar a conta do usuário.
+- Registrar, organizar e apresentar informações financeiras.
+- Sincronizar dados vinculados à conta.
+- Disponibilizar os recursos de backup e recuperação oferecidos pelo aplicativo.
+- Identificar falhas e melhorar a estabilidade.
+- Exibir anúncios e disponibilizar recursos associados a anúncios premiados.
+- Atender solicitações de suporte e de exclusão de dados.
+O tratamento de dados pessoais deve observar as bases legais aplicáveis a cada finalidade. Quando um tratamento depender de consentimento, a autorização correspondente deverá ser solicitada.
+4. Serviços de terceiros
+O Tarkad Wealth utiliza serviços de terceiros para fornecer parte de suas funcionalidades. Esses fornecedores podem tratar informações necessárias à execução dos serviços, conforme suas próprias políticas e as configurações aplicáveis.
 
-Google Play Services & Firebase: Utilizados para a autenticação segura do usuário, gestão do banco de dados em nuvem e monitoramento de estabilidade (crash analytics) do aplicativo.
+Google Play Services e Firebase
 
-Google AdMob: Plataforma responsável pela exibição de anúncios. O AdMob pode coletar identificadores de publicidade do seu dispositivo e dados de uso para personalizar os anúncios exibidos.
+São utilizados para funcionalidades como autenticação, armazenamento e sincronização em nuvem e diagnóstico de falhas. Conforme o serviço, podem tratar dados da conta, registros armazenados e informações técnicas do aplicativo e do dispositivo.
 
-Google Drive API: Caso o usuário opte por realizar backups manuais, o aplicativo solicitará permissão para interagir exclusivamente com a conta do Google Drive do próprio usuário, a fim de exportar e salvar os arquivos de recuperação.
+Google AdMob
 
-3. Uso e Compartilhamento de Informações
-O Tarkad atua sob o princípio da minimização de dados. Nós não comercializamos, alugamos ou transferimos seus dados pessoais ou financeiros para terceiros. As informações coletadas são utilizadas estritamente para a prestação e melhoria do serviço de gestão financeira. O compartilhamento ocorre apenas no âmbito técnico (ex: envio de identificadores anônimos para o Google AdMob gerenciar a veiculação de anúncios, subsidiando a versão gratuita do aplicativo).
+É utilizado para exibir anúncios. O serviço pode tratar identificadores de publicidade, informações do dispositivo, interações com anúncios e dados de uso. A personalização dos anúncios depende das configurações, das permissões e dos mecanismos de consentimento aplicáveis.
 
-4. Retenção de Dados e Direito ao Esquecimento
-Você detém controle integral sobre suas informações, em conformidade com as leis de proteção de dados aplicáveis:
+Google Drive
 
-Gerenciamento Interno: É possível excluir transações, cartões ou registros individuais diretamente na interface do aplicativo, ou redefinir a base de dados por meio da função "Apagar Tudo" nas configurações.
+É utilizado no recurso de backup manual, quando escolhido pelo usuário. A utilização desse recurso depende da autorização de acesso solicitada pelo aplicativo. Os arquivos exportados são armazenados na conta do Google Drive selecionada pelo usuário.
 
-Exclusão Definitiva da Conta: Você pode solicitar a exclusão permanente da sua conta e de todos os dados vinculados nos servidores do Firebase. Este procedimento pode ser realizado de duas formas:
+Google Play
 
-Pelo botão de exclusão de conta localizado nas configurações internas do aplicativo.
+É utilizada para a contratação e o gerenciamento de assinaturas e compras realizadas pela loja, conforme os recursos oferecidos no aplicativo.
+5. Compartilhamento de informações
+O Tarkad Wealth não comercializa nem aluga os registros financeiros inseridos pelos usuários.
 
-Através do nosso Formulário Oficial de Solicitação de Exclusão de Dados.
+Entretanto, o funcionamento do aplicativo envolve o envio de informações a fornecedores de infraestrutura, autenticação, armazenamento, diagnóstico e publicidade, conforme descrito nesta política.
 
-PARTE 2: TERMOS DE USO E ASSINATURAS
-5. Modalidades de Acesso e Tarkad Pro
-O Tarkad disponibiliza ferramentas avançadas de análise e gestão por meio da assinatura premium denominada "Tarkad Pro".
-O acesso às funcionalidades Pro pode ser obtido de forma contínua mediante assinatura ativa, ou liberado de forma provisória e temporária por meio da visualização de anúncios premiados dentro da plataforma.
+Por exemplo, dados vinculados à conta são enviados ao Firebase para sincronização, enquanto informações técnicas e identificadores podem ser tratados pelos serviços de diagnóstico e anúncios.
 
-6. Preços, Faturamento e Cancelamento
-A aquisição da assinatura Tarkad Pro está sujeita às seguintes condições:
+Identificadores técnicos e de publicidade não devem ser considerados necessariamente anônimos, pois podem permitir a identificação de um dispositivo ou sua associação a outras informações.
 
-Valores: Plano Mensal por R$ 14,99 e Plano Anual por R$ 119,99 (valores sujeitos a alterações e tributação conforme a região).
+Informações também poderão ser fornecidas quando houver obrigação legal ou determinação válida de autoridade competente, dentro dos limites aplicáveis.
+6. Segurança das informações
+O Tarkad Wealth utiliza mecanismos de proteção disponíveis no aplicativo e nos serviços contratados para reduzir os riscos de acesso indevido, alteração ou perda de informações.
 
-Gestão de Pagamentos: Todo o processamento de pagamento, faturamento recorrente e renovação automática é administrado exclusivamente pelo ecossistema do Google Play Store.
+Nenhum aplicativo, dispositivo ou serviço em nuvem oferece segurança absoluta. Por isso, não são feitas garantias de ausência de falhas, incidentes ou perda de dados.
 
-Cancelamento: O Tarkad não possui controle direto sobre o faturamento. Cancelamentos, pausas ou alterações no método de pagamento devem ser realizados pelo usuário diretamente na aba de "Assinaturas" da sua conta na Google Play Store.
+A proteção das informações também depende dos cuidados do usuário com o dispositivo e com as contas utilizadas. Recomenda-se manter o sistema atualizado, proteger o acesso ao aparelho e não compartilhar credenciais de autenticação.
+7. Retenção e exclusão de dados
+Os dados são mantidos conforme a finalidade do tratamento, a utilização da conta e as necessidades operacionais e legais aplicáveis.
 
-7. Isenção de Responsabilidade (Disclaimer)
-Ao utilizar o Tarkad, você compreende e concorda que:
+O aplicativo oferece recursos para excluir registros individuais e uma função denominada “Apagar Tudo”. A exclusão de registros, a limpeza dos dados do aplicativo e a exclusão da conta são operações diferentes.
 
-Caráter Educacional e Simulação: O aplicativo é uma ferramenta de apoio à organização pessoal. Todos os módulos de projeção (dividendos, rendimentos, juros compostos e evolução patrimonial) baseiam-se em algoritmos matemáticos determinísticos. Eles representam cenários hipotéticos e não constituem garantia de lucro real, tampouco recomendação de investimento.
+Desinstalar o aplicativo ou limpar seus dados no dispositivo não deve ser entendido como uma solicitação de exclusão da conta ou dos dados armazenados em nuvem.
 
-Limitação de Responsabilidade: Os desenvolvedores do Tarkad não se responsabilizam por:
+A exclusão da conta e dos dados vinculados pode ser solicitada:
+- Pelo recurso de exclusão de conta nas configurações do aplicativo.
+- Pelo Formulário Oficial de Solicitação de Exclusão de Dados, cujo endereço deve estar disponível nesta política e na página do aplicativo.
+- Pelo e-mail fynumptarkad@gmail.com, para orientação e atendimento da solicitação.
+A confirmação da identidade poderá ser necessária para evitar a exclusão indevida de informações de outra pessoa.
 
-Decisões financeiras, alocações de capital ou investimentos realizados com base nas simulações ou relatórios gerados pelo aplicativo.
+Quando houver necessidade de conservar alguma informação por obrigação legal ou para exercício regular de direitos, a conservação deverá se limitar ao necessário para essa finalidade.
 
-Divergências geradas por erros de inserção manual de dados por parte do usuário.
+Arquivos de backup exportados para o Google Drive ou outros locais controlados pelo usuário precisam ser gerenciados nesses respectivos locais. A exclusão da conta no Tarkad não deve ser entendida como exclusão automática de arquivos exportados.
+8. Direitos e solicitações sobre dados pessoais
+Nos termos da legislação aplicável, o usuário pode solicitar informações sobre o tratamento de seus dados e exercer direitos como acesso, correção e exclusão, quando cabíveis.
 
-Eventuais perdas de dados decorrentes de força maior, falhas de sistema operacional ou ausência de rotinas de backup manual por parte do usuário.
+Também pode solicitar esclarecimentos sobre os serviços envolvidos no tratamento e sobre as consequências da exclusão da conta.
 
-8. Contato
-Em caso de dúvidas sobre estes Termos de Uso ou nossa Política de Privacidade, entre em contato com o suporte técnico através do e-mail: fynumptarkad@gmail.com.
+As solicitações devem ser encaminhadas para fynumptarkad@gmail.com. Algumas operações podem exigir confirmação de identidade para proteger o titular dos dados.
+9. Alterações desta política
+Esta política poderá ser atualizada para refletir mudanças nas funcionalidades, nos serviços utilizados ou nas obrigações aplicáveis.
+
+A data apresentada no início do documento identifica a revisão publicada. Quando necessário, alterações relevantes serão comunicadas pelos canais disponíveis no aplicativo.
+PARTE 2 — TERMOS DE USO E ASSINATURAS
+10. Finalidade do aplicativo
+O Tarkad Wealth é uma ferramenta de organização financeira pessoal. Seus recursos auxiliam no registro de informações, no acompanhamento de gastos e no planejamento de metas e patrimônio.
+
+A qualidade dos relatórios, cálculos e projeções depende da precisão e da atualização das informações utilizadas. O usuário deve conferir os registros e os resultados antes de tomar decisões financeiras.
+11. Modalidades de acesso e Tarkad Pro
+O aplicativo oferece funcionalidades gratuitas e recursos adicionais vinculados ao Tarkad Pro.
+
+Conforme a oferta apresentada no aplicativo, o acesso aos recursos Pro pode ocorrer por assinatura ou por liberação temporária após a visualização de anúncios premiados.
+
+A liberação por anúncio possui duração e condições próprias, informadas na interface. Ela não equivale à contratação de uma assinatura.
+
+Os recursos incluídos em cada modalidade podem ser alterados. As condições da oferta devem ser apresentadas antes da contratação ou da utilização do benefício.
+12. Preços, cobrança e renovação
+Os preços, períodos de assinatura e eventuais condições promocionais são apresentados no aplicativo e na tela de compra da Google Play.
+
+O valor aplicável à contratação é o exibido na confirmação da compra. Ele pode variar conforme a região, os tributos e a oferta disponível.
+
+O processamento dos pagamentos e o gerenciamento das assinaturas contratadas pela Google Play são realizados pela plataforma.
+
+As assinaturas podem ter renovação automática, conforme as condições apresentadas no momento da contratação. O usuário deve conferir o período, o valor e as regras de renovação antes de confirmar a compra.
+13. Cancelamento e reembolso
+Assinaturas contratadas pela Google Play devem ser gerenciadas na seção “Pagamentos e assinaturas” da conta utilizada na compra.
+
+Desinstalar o aplicativo ou excluir a conta do Tarkad não cancela automaticamente uma assinatura na Google Play.
+
+O cancelamento impede as próximas renovações, conforme as condições da contratação. A duração do acesso após o cancelamento depende do período adquirido e das regras aplicáveis.
+
+Solicitações de reembolso estão sujeitas às políticas da Google Play e aos direitos previstos na legislação aplicável. O suporte do Tarkad pode orientar o usuário sobre os canais disponíveis.
+14. Simulações e informações financeiras
+As ferramentas de projeção de dividendos, rendimentos, juros compostos e evolução patrimonial apresentam cenários estimados a partir dos dados e das premissas utilizados.
+
+Esses resultados não constituem promessa de rentabilidade, garantia de lucro ou recomendação individual de investimento.
+
+Condições de mercado, tributos, custos, inflação e outros fatores podem produzir resultados diferentes dos apresentados nas simulações.
+
+Quando houver informações obtidas de fontes externas, sua atualização e disponibilidade podem depender dessas fontes. O usuário deve verificar informações relevantes antes de realizar operações ou assumir compromissos financeiros.
+15. Responsabilidades e disponibilidade
+O usuário é responsável pelas informações que insere no aplicativo e pela proteção das credenciais das contas utilizadas.
+
+O aplicativo e os serviços de terceiros podem apresentar indisponibilidade, falhas de sincronização ou interrupções. Recomenda-se conferir a conclusão de operações importantes e manter cópias de informações relevantes pelos recursos disponíveis.
+
+O Tarkad não garante que relatórios e simulações sejam adequados a todas as situações financeiras individuais.
+
+Estas condições não afastam os direitos do usuário nem excluem responsabilidades que não possam ser limitadas pela legislação aplicável.
+16. Contato
+Para dúvidas sobre o aplicativo, assinaturas, tratamento de dados pessoais ou solicitações de exclusão, entre em contato:
+
+E-mail: fynumptarkad@gmail.com
